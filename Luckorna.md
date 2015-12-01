@@ -7,7 +7,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 5. pepparkakshus
 6. Andra advent, två ljus
 7. lussebullar
-8. stjärna
+8. stjärna //
 9. pepparkakor
 10. snöstorm
 11. snögubbe 
