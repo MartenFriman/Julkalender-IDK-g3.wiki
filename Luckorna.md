@@ -10,7 +10,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 8. stjärna //
 9. pepparkakor
 10. snöstorm
-11. snögubbe 
+11. snögubbe //
 12. hjärta
 13. Tredje advent, tre ljus (lucia)
 14. snölykta
