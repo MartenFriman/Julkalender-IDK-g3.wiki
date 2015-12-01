@@ -4,7 +4,9 @@ Vår vision är att skapa en klassisk julkalender, som ska fylla passerande stud
 Färgschemat kommer bestå av "klassiska" julfärger:
 
 * Färg Röd - 255, 0, 0   - #FF0000  
-* Färg Grön - 0, 153, 0   - #009900  
+* Färg Mörkröd - 153, 0, 0 - #990000
+* Färg Grön - 0, 153, 0   - #009900
+* Färg Mörkgrön - 0, 102, 51 - #006633  
 * Färg Brun - 102, 51, 0   - #663300
 * Färg Vit - 255, 255, 255 - #FFFFFF
 * Färg Svart - 0, 0, 0    - #000000
