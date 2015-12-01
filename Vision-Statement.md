@@ -12,3 +12,5 @@ Färgschemat kommer bestå av "klassiska" julfärger:
 * Färg 7 - 224, 224, 224 - #E0E0E0
 
 [MoodBoard](http://i.imgur.com/yiqx3nr.jpg)
+
+
