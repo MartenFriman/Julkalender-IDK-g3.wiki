@@ -7,7 +7,8 @@ Färgschemat kommer bestå av "klassiska" julfärger:
 * Färg Mörkröd - 153, 0, 0 - #990000
 * Färg Grön - 0, 153, 0   - #009900
 * Färg Mörkgrön - 0, 102, 51 - #006633  
-* Färg Brun - 153, 76, 0   - #994C00
+* Färg Brun - 102, 51, 0 - #663300
+* Färg Ljusare Brun - 153, 76, 0   - #994C00
 * Färg Vit - 255, 255, 255 - #FFFFFF
 * Färg Svart - 0, 0, 0    - #000000
 * Färg Beige - 255, 242, 215 - #FFF2D7
