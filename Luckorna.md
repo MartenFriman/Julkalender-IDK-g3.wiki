@@ -1,7 +1,7 @@
 Enkel bakgrund med snö, zoomas in med fokus på rutorna. 
 
 1. tv julkalendern
-2. önskelista
+2. paket
 3. ljuslykta
 4. glögg
 5. pepparkakshus
@@ -14,7 +14,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 12. hjärta
 13. Tredje advent, tre ljus (lucia)
 14. snölykta
-15. paket
+15. julskinka
 16. ej pyntad julgran
 17. julkula
 18. julstrumpa
