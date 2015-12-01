@@ -1,0 +1,26 @@
+Enkel bakgrund med snö, zoomas in med fokus på rutorna. 
+
+1. tv julkalendern
+2. önskelista
+3. ljuslykta
+4. glögg
+5. pepparkakshus
+6. Andra advent, två ljus
+7. lussebullar
+8. stjärna
+9. pepparkakor
+10. snöstorm
+11. snögubbe 
+12. hjärta
+13. Tredje advent, tre ljus (lucia)
+14. snölykta
+15. paket
+16. ej pyntad julgran
+17. julkula
+18. julstrumpa
+19. ernst kirchsteiger
+20. Fjärde advent, fyra ljus
+21. rudolf
+22. nissar
+23. pyntad julgran
+24. TOMTE SOM SKRIKER GOD JUL 
