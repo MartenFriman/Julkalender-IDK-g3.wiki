@@ -8,5 +8,8 @@ Det är lugnt om man kommer försent, men ska försöka att hålla tiden. Skriva
 Arbetsfördelning:
 Vi försöker dela upp arbetet i lika delar. Också att man får jobba med det man kan, men också få en del utmaningar.
 
+Konfliktlösning:
+Röstning om gruppen inte kan komma överens.
+
 
 
