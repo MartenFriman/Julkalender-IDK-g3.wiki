@@ -12,7 +12,7 @@ Färgschemat kommer bestå av "klassiska" julfärger:
 * Färg Svart - 0, 0, 0    - #000000
 * Färg Beige - 255, 242, 215 - #FFF2D7
 * Färg Silver - 224, 224, 224 - #E0E0E0
-* Färg Gul - 255, 255, 51 - #FFFF33
+* Färg Gul - 249, 215, 47 - #F9D72F
 
 [MoodBoard](http://i.imgur.com/yiqx3nr.jpg)
 
