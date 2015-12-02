@@ -13,13 +13,13 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 11. snögubbe //
 12. hjärta
 13. Tredje advent, tre ljus//
-14. snölykta
+14. snölykta - madde
 15. julskinka
 16. ej pyntad julgran //
 17. julkula - JOHANNA
 18. julstrumpa
 19. ernst kirchsteiger
-20. Fjärde advent, fyra ljus - madde
+20. Fjärde advent, fyra ljus //
 21. rudolf -ANTONIA
 22. nissar
 23. pyntad julgran
