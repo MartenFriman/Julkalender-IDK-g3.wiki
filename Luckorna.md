@@ -4,8 +4,8 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 2. paket //
 3. ljuslykta //
 4. glögg
-5. pepparkakshus
-6. Andra advent, två ljus
+5. pepparkakshus //
+6. Andra advent, två ljus - madde
 7. lussebullar
 8. stjärna //
 9. pepparkakor
