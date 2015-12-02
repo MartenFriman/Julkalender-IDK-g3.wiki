@@ -3,7 +3,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 1. tv julkalendern -ernst //
 2. paket //
 3. ljuslykta //
-4. glögg -antonia
+4. glögg -antonia //
 5. pepparkakshus //
 6. Andra advent, två ljus - madde
 7. lussebullar
@@ -20,7 +20,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 18. julstrumpa
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus
-21. rudolf
+21. rudolf -ANTONIA
 22. nissar
 23. pyntad julgran
 24. TOMTE SOM SKRIKER GOD JUL 
