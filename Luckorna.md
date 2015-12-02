@@ -1,21 +1,21 @@
 Enkel bakgrund med snö, zoomas in med fokus på rutorna. 
 
-1. tv julkalendern 
+1. tv julkalendern -ernst //
 2. paket //
 3. ljuslykta //
-4. glögg
+4. glögg -antonia
 5. pepparkakshus //
 6. Andra advent, två ljus - madde
 7. lussebullar
 8. stjärna //
-9. pepparkakor
+9. pepparkakor -freja
 10. snöstorm
 11. snögubbe //
 12. hjärta
 13. Tredje advent, tre ljus (lucia)
 14. snölykta
 15. julskinka
-16. ej pyntad julgran
+16. ej pyntad julgran -johanna
 17. julkula
 18. julstrumpa
 19. ernst kirchsteiger
