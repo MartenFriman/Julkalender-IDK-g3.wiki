@@ -13,7 +13,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 11. snögubbe //
 12. hjärta
 13. Tredje advent, tre ljus//
-14. snölykta - madde
+14. snölykta - MADDE
 15. julskinka
 16. ej pyntad julgran //
 17. julkula - JOHANNA
