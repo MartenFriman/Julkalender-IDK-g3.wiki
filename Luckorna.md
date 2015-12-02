@@ -20,7 +20,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 18. julstrumpa 
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus //
-21. rudolf -ANTONIA
+21. rudolf //
 22. nissar
 23. pyntad julgran
 24. TOMTE - MADDE 
