@@ -6,7 +6,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 4. glögg //
 5. pepparkakshus //
 6. Andra advent, två ljus //
-7. lussebullar
+7. lussebullar - JOHANNA
 8. stjärna //
 9. pepparkakor -freja
 10. snöstorm
@@ -17,7 +17,7 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 15. julskinka
 16. ej pyntad julgran //
 17. julkula //
-18. julstrumpa - JOHANNA
+18. julstrumpa 
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus //
 21. rudolf -ANTONIA
