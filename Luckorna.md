@@ -15,8 +15,8 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 13. Tredje advent, tre ljus (lucia)
 14. snölykta
 15. julskinka
-16. ej pyntad julgran -johanna
-17. julkula
+16. ej pyntad julgran //
+17. julkula - JOHANNA
 18. julstrumpa
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus
