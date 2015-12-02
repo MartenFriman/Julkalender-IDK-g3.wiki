@@ -23,4 +23,4 @@ Enkel bakgrund med snö, zoomas in med fokus på rutorna.
 21. rudolf -ANTONIA
 22. nissar
 23. pyntad julgran
-24. TOMTE SOM SKRIKER GOD JUL 
+24. TOMTE - MADDE 
