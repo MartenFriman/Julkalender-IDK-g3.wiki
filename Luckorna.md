@@ -13,15 +13,15 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 11. snögubbe //
 12. hjärta -ANTONIA
 13. Tredje advent, tre ljus//
-14. snölykta - MADDE
-15. julskinka
+14. snölykta //
+15. julskinka -MADDE
 16. ej pyntad julgran //
 17. julkula //
 18. julstrumpa JOHANNA
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus //
 21. rudolf //
-22. nissar -MADDE
+22. nissar -FREJA
 23. pyntad julgran 
 24. TOMTE - MADDE 
 
