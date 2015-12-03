@@ -8,7 +8,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 6. Andra advent, två ljus //
 7. lussebullar - JOHANNA
 8. stjärna //
-9. pepparkakor -freja
+9. pepparkakor //
 10. snöstorm
 11. snögubbe //
 12. hjärta
