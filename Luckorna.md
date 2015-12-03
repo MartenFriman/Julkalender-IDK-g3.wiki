@@ -22,7 +22,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 20. Fjärde advent, fyra ljus //
 21. rudolf //
 22. nissar
-23. pyntad julgran
+23. pyntad julgran - FREJA
 24. TOMTE - MADDE 
 
 # A few quick and dirty sketches
