@@ -17,6 +17,9 @@ Färgschemat kommer bestå av "klassiska" julfärger:
 * Färg Gul - 249, 215, 47 - #F9D72F
 * Färg Orange - 245, 149, 52
 
+![Colour Palette](http://i.imgur.com/1C88uXY.jpg)
 ![MoodBoard](http://i.imgur.com/yiqx3nr.jpg)
+
+
 
 
