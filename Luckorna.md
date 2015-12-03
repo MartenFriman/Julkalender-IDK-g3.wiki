@@ -1,4 +1,4 @@
-Enkel bakgrund med snö, zoomas in med fokus på rutorna. 
+Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fönstret, zoomas in med fokus på rutorna. 
 
 1. tv julkalendern -ernst //
 2. paket //
