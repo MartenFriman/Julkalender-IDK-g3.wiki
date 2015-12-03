@@ -21,8 +21,8 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus //
 21. rudolf //
-22. nissar -Freja
-23. pyntad julgran -Antonia 
+22. nissar -Antonia 
+23. pyntad julgran -Freja
 24. TOMTE - MADDE 
 
 # A few quick and dirty sketches
