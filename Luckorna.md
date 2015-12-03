@@ -17,7 +17,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 15. julskinka -MADDE
 16. ej pyntad julgran //
 17. julkula //
-18. julstrumpa JOHANNA
+18. julstrumpa //
 19. ernst kirchsteiger
 20. Fjärde advent, fyra ljus //
 21. rudolf //
