@@ -24,3 +24,9 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 22. nissar
 23. pyntad julgran
 24. TOMTE - MADDE 
+
+# A few quick and dirty sketches
+
+![Imgur](http://i.imgur.com/OLwLdOI.jpg?1)
+![Imgur](http://i.imgur.com/AnMZouy.jpg?1)
+![Imgur](http://i.imgur.com/KFRPn9M.jpg?1)
