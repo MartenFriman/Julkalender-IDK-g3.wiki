@@ -11,7 +11,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 9. pepparkakor //
 10. snöstorm
 11. snögubbe //
-12. hjärta -ANTONIA
+12. hjärta //
 13. Tredje advent, tre ljus//
 14. snölykta //
 15. julskinka -MADDE
