@@ -21,7 +21,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 19. julstad FREJA
 20. Fjärde advent, fyra ljus //
 21. rudolf //
-22. nissar -Antonia 
+22. nissar //
 23. pyntad julgran //
 24. TOMTE - MADDE 
 
