@@ -23,7 +23,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 21. rudolf //
 22. nissar //
 23. pyntad julgran //
-24. TOMTE - MADDE 
+24. TOMTE//
 
 # A few quick and dirty sketches
 
