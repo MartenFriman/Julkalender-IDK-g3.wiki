@@ -9,7 +9,7 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 7. lussebullar //
 8. stjärna //
 9. pepparkakor //
-10. snöstorm
+10. skidor JOHANNA
 11. snögubbe //
 12. hjärta //
 13. Tredje advent, tre ljus//
@@ -18,11 +18,11 @@ Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fön
 16. ej pyntad julgran //
 17. julkula //
 18. julstrumpa //
-19. ernst kirchsteiger JOHANNA
+19. julstad FREJA
 20. Fjärde advent, fyra ljus //
 21. rudolf //
 22. nissar -Antonia 
-23. pyntad julgran -Freja
+23. pyntad julgran //
 24. TOMTE - MADDE 
 
 # A few quick and dirty sketches
