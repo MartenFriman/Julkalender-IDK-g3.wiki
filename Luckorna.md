@@ -1,6 +1,6 @@
 Kalender bestående av ett vardagsrum med öppen spis, snö faller utanför fönstret, zoomas in med fokus på rutorna. 
 
-1. tv julkalendern -ernst //
+1. tv julkalendern -ernst // 
 2. paket //
 3. ljuslykta //
 4. glögg //
